@@ -1,8 +1,9 @@
 """Phone at 1%: The Funniest Excuse.
 
-Writes one funny line (at most 140 characters) to /output/entry.txt:
-the phone's own excuse for dying at 1% battery, in the phone's voice,
-with the punch landing in the last words.
+Writes one funny line (at most 140 characters) to /output/entry.txt.
+The phone bargains in its own voice: it claims it spent its last
+power deleting the ex's number, then threatens to forget mum's
+birthday too unless it is plugged in, so the punch lands last.
 """
 
 import os
