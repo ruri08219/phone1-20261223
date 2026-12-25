@@ -1,23 +1,27 @@
-"""Phone at 1%: The Funniest Excuse.
+"""Phone at 1% bargaining for its life, one excuse at a time.
 
-Writes one funny line (at most 140 characters) to /output/entry.txt.
-The phone bargains in its own voice: it claims it spent its last
-power deleting the ex's number, then threatens to forget mum's
-birthday too unless it is plugged in, so the punch lands last.
+Setup first, punch last: a helpful deletion, a smug you're-welcome,
+then the charger ultimatum.
+
+The joke treats the dying phone like a cheeky negotiator bargaining
+for a charger: it claims credit for deleting an ex's number to save
+power, then demands to be plugged in before it forgets something
+that actually matters. The punch lands at the very end, with mum's
+birthday as the final, personal threat.
 """
 
 import os
 
 ENTRY = (
-    "At 1%, I deleted your ex's number to save power. You're welcome "
-    "\u2014 now plug me in before I forget your mum's birthday too."
+    "At 1%, I deleted your ex's number to save power. "
+    "You're welcome \u2014 now plug me in before I forget your mum's birthday too."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
